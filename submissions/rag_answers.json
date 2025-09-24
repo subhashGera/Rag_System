@@ -1,0 +1,127 @@
+[
+  {
+    "id": "q0",
+    "question": "State a key feature of AuroraCalc.",
+    "answer": "AuroraCalc switches to FFT-based multiplication for large degrees. Settings can be tuned per environment."
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of AuroraCalc.",
+    "answer": "AuroraCalc switches to FFT-based multiplication for large degrees. Settings can be tuned per environment."
+  },
+  {
+    "id": "q2",
+    "question": "State a key feature of AuroraCalc.",
+    "answer": "AuroraCalc switches to FFT-based multiplication for large degrees. Settings can be tuned per environment."
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of AuroraCalc.",
+    "answer": "AuroraCalc switches to FFT-based multiplication for large degrees. Settings can be tuned per environment."
+  },
+  {
+    "id": "q4",
+    "question": "Which library exports expressions to LaTeX?",
+    "answer": "AuroraCalc supports exporting expressions to LaTeX."
+  },
+  {
+    "id": "q5",
+    "question": "State a key feature of NebulaDB.",
+    "answer": "NebulaDB supports automatic schema inference for JSON documents."
+  },
+  {
+    "id": "q6",
+    "question": "State a key feature of NebulaDB.",
+    "answer": "NebulaDB supports automatic schema inference for JSON documents."
+  },
+  {
+    "id": "q7",
+    "question": "State a key feature of NebulaDB.",
+    "answer": "NebulaDB supports automatic schema inference for JSON documents."
+  },
+  {
+    "id": "q8",
+    "question": "What is the default port for NebulaDB?",
+    "answer": "NebulaDB supports JSON documents with automatic schema inference."
+  },
+  {
+    "id": "q9",
+    "question": "Name one role available in NebulaDB RBAC.",
+    "answer": "NebulaDB provides role-based access control with three roles: reader, writer, and admin."
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q12",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q13",
+    "question": "State a key feature of VulcanGraph.",
+    "answer": "VulcanGraph supports proximity operators using `~k` syntax."
+  },
+  {
+    "id": "q14",
+    "question": "What is the default port for VulcanGraph?",
+    "answer": "The default port for VulcanGraph is 7342."
+  },
+  {
+    "id": "q15",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "QuasarMQ includes QoS levels 0, 1, and 2 similar to MQTT."
+  },
+  {
+    "id": "q16",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "QuasarMQ includes QoS levels 0, 1, and 2 similar to MQTT."
+  },
+  {
+    "id": "q17",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "QuasarMQ includes QoS levels 0, 1, and 2 similar to MQTT."
+  },
+  {
+    "id": "q18",
+    "question": "What QoS levels does QuasarMQ support?",
+    "answer": "QuasarMQ supports QoS levels 0, 1, and 2."
+  },
+  {
+    "id": "q19",
+    "question": "State a key feature of QuasarMQ.",
+    "answer": "QuasarMQ includes QoS levels 0, 1, and 2 similar to MQTT."
+  },
+  {
+    "id": "q20",
+    "question": "What ranking function does OrionSearch use?",
+    "answer": "OrionSearch uses BM25 ranking."
+  },
+  {
+    "id": "q21",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch provides a user-friendly interface for managing and analyzing data."
+  },
+  {
+    "id": "q22",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch provides a user-friendly interface for managing and analyzing data."
+  },
+  {
+    "id": "q23",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch provides a user-friendly interface for managing and analyzing data."
+  },
+  {
+    "id": "q24",
+    "question": "State a key feature of OrionSearch.",
+    "answer": "OrionSearch provides a user-friendly interface for managing and analyzing data."
+  }
+]
